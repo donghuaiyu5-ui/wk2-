@@ -1,0 +1,6 @@
+My Name: Huaiyu Dong
+My Partner Name: Jooyeon Lee
+
+The Seaport is on the East River near lower Manhattan. Wooden docks sit over the water, and there is a huge ship next to the pier. Its long wooden hull sits low in the water, with a tall mast and a small flag. The river is calm, with a few bright ripples where the light hits.
+
+This is my first time using p5js independently, and I think it's a novel experience, but there have also been many errors that have occurred during it. In addition to the basic code I learned in class, I also referenced YouTube tutorials to create my first assignment. For the final product, I feel that there is still room for improvement. I think I should express as much as possible the content described by my partner, such as more detailed depictions of Seaport scenes rather than abstract images. But during the production process, I still consolidated these knowledge again.
